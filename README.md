@@ -1,17 +1,3 @@
-<h1 align="center">⚡ Al3xVim</h1>
-
-<p align="center">
-  A colorful, AI-powered Neovim workspace with Vim at its core.
-</p>
-
-<p align="center">
-  <img src="assets/portrait.png" width="280" alt="Alex's ASCII portrait from the Al3xVim dashboard" />
-</p>
-
-<p align="center">
-  Neovim · Lua · Catppuccin · Claude Code · Codex
-</p>
-
 ## ✨ Features
 
 - A familiar VS Code-style workflow with a left-hand file explorer, editor buffers, and an optional right-hand AI agent panel.
